@@ -167,12 +167,12 @@ pip install -r requirements.txt
 Place the original challenge CSVs in `data/` (see [data/README.md](data/README.md)).
 
 ```bash
-python run_submission.py --test data/X_test_1zTtEnD.csv
+python run_submission.py --test data/X_test.csv
 
 python validate.py \
-    --train data/X_train_9xQjqvZ.csv \
-    --labels data/y_train_Ppwhaz8.csv \
-    --test data/X_test_1zTtEnD.csv
+    --train data/X_train.csv \
+    --labels data/y_train.csv \
+    --test data/X_test.csv
 ```
 
 The scripts write their outputs to `results/`. For the notebooks, run `jupyter lab` from the repository root. No GPU or external data is required. Raw challenge data and row-level reconstruction outputs are excluded from Git by default; review notebook outputs before public sharing.
