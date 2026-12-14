@@ -1,0 +1,24 @@
+[project]
+name = "qrt-asset-allocation-performance-forecasting-2026-leakage"
+version = "0.1.0"
+description = "Add your description here"
+readme = "README.md"
+authors = [
+    { name = "MaximeCoppa", email = "maxime.coppa@gmail.com" }
+]
+requires-python = ">=3.12"
+dependencies = [
+    "black>=26.12.0",
+    "jupyterlab>=4.7.0",
+    "matplotlib>=3.11.2",
+    "numpy>=2.5.5",
+    "pandas>=3.1.2",
+    "scipy>=1.18.1",
+]
+
+[project.scripts]
+qrt-asset-allocation-performance-forecasting-2026-leakage = "qrt_asset_allocation_performance_forecasting_2026_leakage:main"
+
+[build-system]
+requires = ["uv_build>=0.13.12,<0.14.0"]
+build-backend = "uv_build"
