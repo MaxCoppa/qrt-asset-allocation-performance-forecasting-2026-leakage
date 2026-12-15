@@ -46,6 +46,6 @@ This extended investigation achieved a **public leaderboard accuracy of 0.81**. 
 
 ## Discussion and future work
 
-These results illustrate the potential impact of temporal information leakage on benchmark performance rather than prospective forecasting ability. They do not establish how other participants obtained their scores.
+These results illustrate the potential impact of temporal information leakage on benchmark performance rather than prospective forecasting ability.
 
 A natural next step would be to remove overlapping observations that expose earlier targets and reassess forecasting performance under a strictly chronological evaluation framework.
