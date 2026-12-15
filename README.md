@@ -1,4 +1,4 @@
-# QRT ENS Data Challenge 2026 — Temporal Leakage Investigation
+# QRT ENS Data Challenge 2026 - Temporal Leakage Investigation
 
 ## Motivation
 
@@ -8,7 +8,7 @@ While my initial forecasting experiments achieved approximately 51–52% directi
 
 This repository primarily focuses on **temporal leakage investigation and retrospective target retrieval using the supplied challenge data**.
 
-**Public leaderboard: 0.81 accuracy — 33rd / 2,076 participants (December 15, 2026).**
+**Public leaderboard: 0.81 accuracy - 33rd / 2,076 participants (December 15, 2026).**
 
 ## Temporal reconstruction
 
