@@ -2,7 +2,7 @@
 
 ## Motivation
 
-Following my work on the [2025 QRT ENS Data Challenge](https://github.com/MaxCoppa/qrt-asset-allocation-performance-forecasting), where I developed a comprehensive forecasting pipeline with particular emphasis on experimentation and evaluation, I approached the [2026 edition](https://challengedata.ens.fr/challenges/167) from a different perspective.
+Following my work on the [2025 QRT DataChallenge](https://github.com/MaxCoppa/qrt-asset-allocation-performance-forecasting), where I developed a comprehensive forecasting pipeline with particular emphasis on experimentation and evaluation, I approached the [2026 edition](https://challengedata.ens.fr/challenges/167) from a different perspective.
 
 While my initial forecasting experiments achieved approximately 51–52% directional accuracy under purged validation, leaderboard scores exceeded 80%. This discrepancy motivated an investigation into potential sources of information leakage.
 
