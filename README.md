@@ -8,7 +8,7 @@ While my initial forecasting experiments achieved approximately 51–52% directi
 
 This repository primarily focuses on **temporal leakage investigation and retrospective target retrieval using the supplied challenge data**.
 
-**Public leaderboard: 0.81 accuracy - 33rd / 2,076 participants (December 15, 2026).**
+**Final private leaderboard: 0.823 accuracy - 30th / 2,078 participants (top 1.5%, December 16, 2026).**
 
 ## Temporal reconstruction
 
@@ -29,7 +29,7 @@ The reconstruction methodology consists of:
 - Constructing a directed temporal graph from the strongest matching pairs.
 - Retrieving earlier targets from the aligned historical returns of later snapshots.
 
-The methodology is evaluated through sparse training panels and masked-return experiments. Using only the supplied challenge data, this approach achieves a **public leaderboard accuracy of 0.67**.
+The methodology is evaluated through sparse training panels and masked-return experiments. Using only the supplied challenge data, this approach achieves a **private leaderboard accuracy of 0.6769**.
 
 ## Extended AI-assisted research
 
@@ -37,7 +37,7 @@ Through an extensive research dialogue with **GPT-6.2 Astra as an AI research co
 
 Through successive hypotheses and empirical experiments, the AI identified candidate trading calendars and relevant historical equity returns from Japan, Hong Kong, South Korea and mainland China. These external observations were used to estimate allocation exposures and reconstruct returns that could not be directly retrieved from overlapping historical windows.
 
-This extended investigation achieved a **public leaderboard accuracy of 0.81**. The corresponding methodology is not included in this repository.
+This extended investigation achieved **0.81 public accuracy and 0.823 private accuracy**, ranking 30th out of 2,078 participants on the final private leaderboard. The corresponding methodology is not included in this repository.
 
 ## Notebooks
 
